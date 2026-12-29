@@ -19,6 +19,13 @@ I'm a passionate engineering student interested in software development, problem
 - **Currently Learning:** DSA, SQL, Backend Development
 - **Tools:** VS Code, Git, GitHub
 
+### 🏅 My Tech Stack
+
+- Python
+- SQL
+- DSA
+- GitHub
+
 ### 📂 My Projects
 
 - **OptiCrop:** Smart Agricultural Production Optimization Engine.

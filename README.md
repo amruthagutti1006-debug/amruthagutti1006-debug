@@ -26,6 +26,28 @@ I'm a passionate engineering student interested in software development, problem
 - DSA
 - GitHub
 
+## 📚 Currently Learning
+
+- Python Programming
+- Data Structures & Algorithms
+- SQL and MySQL
+- Backend Development
+- REST APIs and JSON
+
+## 🎯 My Career Goals
+
+- Become a skilled Backend Developer.
+- Build scalable and practical applications.
+- Improve problem-solving and coding skills.
+- Participate in hackathons and coding challenges.
+- Contribute to open-source projects.
+
+## 🌱 Beyond Coding
+
+- Exploring Artificial Intelligence.
+- Learning new technologies.
+- Improving logical thinking and problem-solving.
+
 ### 📂 My Projects
 
 - **OptiCrop:** Smart Agricultural Production Optimization Engine.
@@ -41,7 +63,7 @@ I'm a passionate engineering student interested in software development, problem
 ### 📫 Connect With Me
 
 - GitHub: [My GitHub Profile](https://github.com/amruthagutti1006-debug)
-
+- Linkedin: www.linkedin.com/in/amrutha-gutti
 ---
 
 ⭐ *Learning every day, building step by step!* 

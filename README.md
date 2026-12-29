@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Amrutha! 👋
 
-<!--
-**amruthagutti1006-debug/amruthagutti1006-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 ECE Undergraduate | CSE Minor Student
 
-Here are some ideas to get you started:
+💻 Aspiring Backend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a passionate engineering student interested in software development, problem-solving, and emerging technologies.
+
+### 🚀 About Me
+- 🌱 Currently learning Python and Data Structures & Algorithms.
+- 💡 Interested in Backend Development and Artificial Intelligence.
+- 🔍 Exploring SQL, APIs, and web technologies.
+- 🛠️ Building projects to improve my practical coding skills.
+- 🎯 Working towards becoming a skilled software developer.
+
+### 💻 Technologies & Tools
+
+- **Programming:** Python, HTML
+- **Currently Learning:** DSA, SQL, Backend Development
+- **Tools:** VS Code, Git, GitHub
+
+### 📂 My Projects
+
+- **OptiCrop:** Smart Agricultural Production Optimization Engine.
+- **Omega Hospital:** HTML-based web project.
+
+### 🎯 2027 Goals
+- Strengthen Python and DSA fundamentals.
+- Learn backend development.
+- Build real-world software projects.
+- Participate in coding challenges and hackathons.
+- Secure a software development internship.
+
+### 📫 Connect With Me
+
+- GitHub: [My GitHub Profile](https://github.com/amruthagutti1006-debug)
+
+---
+
+⭐ *Learning every day, building step by step!* 

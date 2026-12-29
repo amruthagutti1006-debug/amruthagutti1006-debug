@@ -31,8 +31,6 @@ I'm a passionate engineering student interested in software development, problem
 - Python Programming
 - Data Structures & Algorithms
 - SQL and MySQL
-- Backend Development
-- REST APIs and JSON
 
 ## 🎯 My Career Goals
 

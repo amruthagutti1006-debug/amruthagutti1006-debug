@@ -64,4 +64,25 @@ I'm a passionate engineering student interested in software development, problem
 - Linkedin: www.linkedin.com/in/amrutha-gutti
 ---
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amruthagutti1006-debug&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amruthagutti1006-debug&layout=compact&theme=tokyonight)
+
+## 🔥 GitHub Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=amruthagutti1006-debug&theme=tokyonight)
+
 ⭐ *Learning every day, building step by step!* 
+---
+
+## 🏆 Certifications & Achievements
+
+- 📜 Continuously pursuing professional certifications in technology.
+- 💡 Exploring Artificial Intelligence and Machine Learning.
+- 🚀 Participating in technical learning activities and workshops.
+
+---
